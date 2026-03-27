@@ -1,0 +1,5 @@
+{
+  "name": "Primal Rhythm",
+  "description": "An ancestral living companion to align your life with nature's cycles, track primal habits, and keep your inner campfire burning.",
+  "requestFramePermissions": ["geolocation"]
+}
